@@ -166,7 +166,7 @@ bp_df <- data.frame(public_client_id = names(bp), berger_parker = bp)
 
 alpha_meta <- Reduce(function(x, y) merge(x, y, by="public_client_id", all=TRUE),
              list(filtered_metadata, obs_feats, shannon, bp_df))
-alpha_meta
+#alpha_meta
 ```
 
 ```{r save.csv}
@@ -232,7 +232,7 @@ bp_df_fu <- data.frame(public_client_id = names(bp_fu),
 
 alpha_meta_followup <- Reduce(function(x, y) merge(x, y, by="public_client_id", all=TRUE),
              list(obs_feats_fu, shannon_fu, bp_df_fu))
-alpha_meta_followup
+#alpha_meta_followup
 ```
 
 ```{r save.csv.followup}

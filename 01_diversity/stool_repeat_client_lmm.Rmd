@@ -22,6 +22,7 @@ library(lmerTest)    # Generate p-values for F-test or t-test
 library(cowplot)
 
 packageVersion("lme4")
+citation("emmeans")
 ```
 
 
@@ -169,7 +170,7 @@ formula(models_interaction$observed_features)
 ```
 
 ```{r get.estimates}
-models_interaction$observed_features
+models_interaction$shannon_index
 ```
 Looks like the average person in the reference/none group showed a slight
 decrease in the number of observed features over time. In particular, it's a decrease
@@ -203,6 +204,7 @@ emm <- emmeans(models_interaction$observed_features, ~ abx_recency | time_100,
                                         length.out = 50))) # 50 time points
 
 emm_df <- as.data.frame(emm)
+emtrends(models_interaction$observed_features, "abx_recency", var = "time_100")
 ```
 
 ```{r plot.emm}

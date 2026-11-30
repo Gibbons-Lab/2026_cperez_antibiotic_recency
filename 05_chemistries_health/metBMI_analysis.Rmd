@@ -110,7 +110,6 @@ metBMI_meta_clean <- metBMI_meta_clean %>%
 cor_test <- cor.test(metBMI_meta_clean$resid_predict_BMI, 
                      metBMI_meta_clean$resid_measured_BMI,
                      method = "pearson")
-
 cor_test
 
 r <- cor_test$estimate
@@ -118,7 +117,7 @@ p <- cor_test$p.value
 
 corr_test_label <- paste0(
   sprintf("Pearson's r = %.4f", r),
-  "\nP= ", format.pval(p, digits = 4)
+  "\nP ", format.pval(p, digits = 4)
 )
 
 corr_metBMI_plot <- ggplot(metBMI_meta_clean, aes(x=bBMI, y=BMI_CALC)) +
