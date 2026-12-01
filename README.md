@@ -71,3 +71,17 @@ To reproduce the results in this directory, please follow these steps:<br>
      - Initial regressions and History T2D moderation: [notebook](https://github.com/Gibbons-Lab/2026_cperez_antibiotic_recency/blob/main/05_chemistries_health/abx_clinical_chemistry_regressions.ipynb)
      - MetBMI analysis: obtain [coefficients](https://www.nature.com/articles/s41591-023-02248-0) from Watanabe et al., apply [coefficients](https://github.com/Gibbons-Lab/2026_cperez_antibiotic_recency/blob/main/05_chemistries_health/bBMI_Antibiotics_reharmonized.ipynb) and [imputation](https://github.com/Gibbons-Lab/2026_cperez_antibiotic_recency/blob/main/05_chemistries_health/missForest_imputation.R)
 
+## Installation Guide
+
+All dependencies (Python and R) are installed from a single [conda](https://docs.conda.io/en/latest/miniconda.html) environment file.
+
+```bash
+git clone https://github.com/Gibbons-Lab/2026_cperez_antibiotic_recency.git
+cd 2026_cperez_antibiotic_recency
+conda env create -f environment.yml
+conda activate abx_env
+```
+
+This creates an environment that can be used to run all analyses. The internal ISB package
+`arivale_data_interface` is not included; it is only needed for notebooks that load Arivale
+participant-level data (see Data Availability).
