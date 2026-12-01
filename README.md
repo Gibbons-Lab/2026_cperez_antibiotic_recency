@@ -79,9 +79,21 @@ All dependencies (Python and R) are installed from a single [conda](https://docs
 git clone https://github.com/Gibbons-Lab/2026_cperez_antibiotic_recency.git
 cd 2026_cperez_antibiotic_recency
 conda env create -f environment.yml
-conda activate abx_env
 ```
 
-This creates an environment that can be used to run all analyses. The internal ISB package
-`arivale_data_interface` is not included; it is only needed for notebooks that load Arivale
-participant-level data (see Data Availability).
+This creates an environment that can be used to run all analyses (typical install time ~ 3 minutes). The internal ISB package
+`arivale_data_interface` is not included; it is only needed for notebooks that load Arivale participant-level data (see Data Availability).
+
+## Demo
+The demo creates the genus-level circular heatmap (Figure 2) from the summary-level tables in ciros_demo/. These summary-level tables are also provided in Table S2 and S3 in the paper's supplement. However, for this demo, nothing needs to be downloaded separately.
+
+```bash
+conda activate abx_env
+cd 02_microbes
+Rscript -e 'rmarkdown::render("microbe_sectioned_circos.Rmd")'
+```
+
+**Expected Output**
+- ciros_demo/circos_sectioned_OR_CLR.pdf: circular heatmap of CLR-abundance coefficients and presence/absence odds ratios (Figure 2).
+-  This should run in < 1 minute.
+
