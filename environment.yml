@@ -1,4 +1,4 @@
-name: arivale-py
+name: abx_env
 channels:
   - conda-forge
   - bioconda
