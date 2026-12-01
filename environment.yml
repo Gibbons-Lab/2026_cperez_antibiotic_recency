@@ -217,7 +217,6 @@ dependencies:
   - zipp=3.17.0
   - zstd=1.5.5
   - pip:
-      - arivale-data-interface==0.1.1
       - biopython==1.85
       - brokenaxes==0.6.1
       - choreographer==1.0.10
@@ -253,4 +252,3 @@ dependencies:
       - termcolor==3.3.0
       - upsetplot==0.9.0
       - widgetsnbextension==4.0.10
-prefix: /users/cperez/miniconda3/envs/arivale-py
