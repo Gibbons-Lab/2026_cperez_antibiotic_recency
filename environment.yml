@@ -107,7 +107,6 @@ dependencies:
   - r-circlize
   - r-vegan=2.7_1
   - r-permute
-  - r-ecodist
   - r-lme4=1.1_37
   - r-lmertest
   - r-emmeans=2.0.3
