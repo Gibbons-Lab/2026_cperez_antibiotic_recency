@@ -3,7 +3,6 @@
 # Load libs
 library(permute)
 library(vegan)
-library(ecodist)
 library(glue)
 library(dplyr)
 library(tidyr)
