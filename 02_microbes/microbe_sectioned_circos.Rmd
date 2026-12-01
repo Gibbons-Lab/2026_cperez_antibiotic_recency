@@ -14,16 +14,17 @@ library(circlize)
 ```
 
 ```{r read}
+# Replaced data with demo folder for compatibility
 # --- OR / logistic ---
-microbe_ORs = read.csv("../data/sig_logit_all_ors_rarefied.csv")
-q_values_OR = read.csv("../data/sig_logit_all_qs_rarefied.csv")
+microbe_ORs = read.csv("../ciros_demo/sig_logit_all_ors_rarefied.csv")
+q_values_OR = read.csv("../ciros_demo/sig_logit_all_qs_rarefied.csv")
 rownames(microbe_ORs) = microbe_ORs$plot_name
 rownames(q_values_OR) = q_values_OR$plot_name
 q_values_OR$plot_name <- NULL; q_values_OR$feature <- NULL
 
 # --- CLR / beta ---
-microbe_betas = read.csv("../data/microbe_betas_sugar_chol_abx_10percent.csv")
-q_values_beta = read.csv("../data/microbe_qs_sugar_chol_abx_10percent.csv")
+microbe_betas = read.csv("../ciros_demo/microbe_betas_sugar_chol_abx_10percent.csv")
+q_values_beta = read.csv("../ciros_demo/microbe_qs_sugar_chol_abx_10percent.csv")
 rownames(microbe_betas) = microbe_betas$plot_name
 rownames(q_values_beta) = q_values_beta$plot_name
 q_values_beta$plot_name <- NULL; q_values_beta$feature <- NULL
@@ -141,7 +142,8 @@ beta_col_fun <- colorRamp2(c(-1, 0, 1),  c("blue", "white", "red"))
 ```
 
 ```{r circos, fig.height=8, fig.width=9}
-pdf("../figures/circos_sectioned_OR_CLR.pdf", width = 9, height = 8)
+#pdf("../ciros_demo/circos_sectioned_OR_CLR.pdf", width = 9, height = 8)
+pdf("../ciros_demo/circos_sectioned_OR_CLR.pdf", width = 9, height = 8)
 circos.clear(); circos.par(RESET = TRUE)
 # gap.after: small gaps between the three sectors, larger opening back to start (top).
 circos.par(start.degree = 90,
