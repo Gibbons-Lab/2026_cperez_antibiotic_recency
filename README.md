@@ -10,7 +10,7 @@ crystal.perez@isbscience.org
 
 ## Project Structure and Organization
 
-The repository is organized into numbered subdirectories that follow the order of the Results section.
+The repository is organized into numbered subdirectories that follow the order of the Results section. All analyses were performed on a Linux-based high-performance computing environment (x86_64 architecture) with 40 CPU cores and 1 TB of RAM.
 
 ## Directory Overview
 The following are located in the parent directory:
